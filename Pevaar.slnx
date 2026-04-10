@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiApi/MiApi.csproj" />
+  <Project Path="PracticaPOO/PracticaPOO.csproj" />
+</Solution>
