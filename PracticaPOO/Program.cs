@@ -74,6 +74,7 @@ namespace PracticaPOO
         {
             Console.WriteLine("Hello, World!");
             Scanner scanner = new Scanner("Nmap 7.92", "51.89.246.150");
+            scanner.Connect();
             scanner.Execute();
 
 
