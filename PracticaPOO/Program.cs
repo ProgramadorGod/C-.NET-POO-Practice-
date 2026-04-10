@@ -20,5 +20,19 @@ public class Scanner:Tool
 
     public override void Execute()
     {
-        Console.WriteLine("Scanning...");
+        Console.WriteLine($"The tool {Name}" is now scanning ...");
+
     }
+
+
+
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Scanner scanner1 = new Scanner();
+        scanner1.Name = "Nmap 7.92";
+        scanner1.Execute();
+    }
+}
