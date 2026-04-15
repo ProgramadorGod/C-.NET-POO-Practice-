@@ -4,43 +4,50 @@
 
 namespace PracticaPOO
 {
-    public abstract class Tool
-    {
-        public String Name { get; set; }
-        public String Target { get; set; }
 
 
-        public Tool(string name, string target)
-        {
-            Name = name;
-            Target = target;
-        }
-
-        public abstract void Execute();
-
-      
+    public interface IConnectable
+    { 
+        string Protocol { get; }
+        bool Connect();
     }
-
 
     public class Scanner : Tool , IConnectable
         {
 
+            private bool _isConnected = false; // Estado interno privado
 
             public Scanner(string n, string t) : base(n, t)
             {
                 
             }
+            public string Protocol => "TCP";
 
-
-            public void Connect()
+            public bool Connect()
             {
-                Console.WriteLine($"[+] Conectando a {Target}...");
-                Console.WriteLine($"[+] Conexión establecida con {Target}");
+                // Console.WriteLine($"[+] Conectando a {Target}...");
+                Console.WriteLine($"[+] Trying handshake with {Target}...");
+
+                if (Target.StartsWith("192.168"))
+                {
+                    Console.WriteLine($"[!] Warning: {Target} is a private IP address.");
+                    return false;
+                }
+
+                _isConnected = true;
+                Console.WriteLine($"[+] Connection established with {Target}");
+                return _isConnected;
+
             }
 
             public override void Execute()
             {
                 // Console.WriteLine($"The tool {Name} is now scanning ...");
+                if (!_isConnected)
+                {
+                    Console.WriteLine($"[!] Error: Not connected to {Target}. Please connect first.");
+                    return;
+                }
                 // Console.WriteLine("The tool is now scanning ...");   
                 Console.WriteLine($"[+] Iniciando {Name}");
                 Console.WriteLine($"[+] Objetivo: {Target}");
@@ -73,14 +80,28 @@ namespace PracticaPOO
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
-            Scanner scanner = new Scanner("Nmap 7.92", "51.89.246.150");
-            scanner.Connect();
-            scanner.Execute();
+            Console.WriteLine("\n================================================================");
+            Console.WriteLine("\n       Welcome to the Penetration Testing Framework!");
+            Console.WriteLine("\n================================================================\n");
 
 
-            Console.WriteLine("\n");
-            Exploit exploit = new Exploit("Rootkit", "192.168.1.100");
-            exploit.Execute();
+            AuditEngine sentinel = new AuditEngine();
+
+            Scanner nmap = new Scanner("Nmap", "192.168.1.100");
+
+            Exploit eternalblue = new Exploit("EternalBlue", "51.89.246.150");
+
+
+            sentinel.AddTool(nmap);
+            sentinel.AddTool(eternalblue);
+
+            sentinel.Run();
+
+            Console.WriteLine("\nPresiona cualquier tecla para salir...");
+            Console.ReadKey();
+
+            
+            
 
 
 

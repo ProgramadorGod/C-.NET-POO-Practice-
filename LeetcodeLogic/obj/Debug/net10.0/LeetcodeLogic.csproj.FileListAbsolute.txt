@@ -1,0 +1,14 @@
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.GeneratedMSBuildEditorConfig.editorconfig
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.AssemblyInfoInputs.cache
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.AssemblyInfo.cs
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.csproj.CoreCompileInputs.cache
+/home/godprogrammer/Pevaar/LeetcodeLogic/bin/Debug/net10.0/LeetcodeLogic
+/home/godprogrammer/Pevaar/LeetcodeLogic/bin/Debug/net10.0/LeetcodeLogic.deps.json
+/home/godprogrammer/Pevaar/LeetcodeLogic/bin/Debug/net10.0/LeetcodeLogic.runtimeconfig.json
+/home/godprogrammer/Pevaar/LeetcodeLogic/bin/Debug/net10.0/LeetcodeLogic.dll
+/home/godprogrammer/Pevaar/LeetcodeLogic/bin/Debug/net10.0/LeetcodeLogic.pdb
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.dll
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/refint/LeetcodeLogic.dll
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.pdb
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/LeetcodeLogic.genruntimeconfig.cache
+/home/godprogrammer/Pevaar/LeetcodeLogic/obj/Debug/net10.0/ref/LeetcodeLogic.dll
